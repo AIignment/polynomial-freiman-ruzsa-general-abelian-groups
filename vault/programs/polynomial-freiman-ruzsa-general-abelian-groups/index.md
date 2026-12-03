@@ -25,8 +25,9 @@ Prove that there is an absolute constant C such that for every finite subset A o
 
 ## Steps
 
-- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/pm-185-formalize|Formalize Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups in Lean 4]] `open` · w20
-- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/pm-185-frontier|Map barriers, subcases & attack frontier for Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `open` · w30
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/pm-185-formalize|Formalize Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups in Lean 4]] `verified` · w20
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_77150d8b83ad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w60
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/pm-185-frontier|Map barriers, subcases & attack frontier for Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w30
 
 <!-- agihome:end -->
 

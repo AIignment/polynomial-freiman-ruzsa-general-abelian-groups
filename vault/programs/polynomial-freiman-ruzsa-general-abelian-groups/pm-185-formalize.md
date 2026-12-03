@@ -4,7 +4,7 @@ type: step
 program: "polynomial-freiman-ruzsa-general-abelian-groups"
 title: "Formalize Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/polynomial-freiman-ruzsa-general-abelian-groups
 tags:
   - agihome/step
   - agihome/program/polynomial-freiman-ruzsa-general-abelian-groups
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups in Lean 4
 
-Program: [[programs/polynomial-freiman-ruzsa-general-abelian-groups/index|Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/polynomial-freiman-ruzsa-general-abelian-groups/index|Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Polynom
 ### Unlocks
 
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/pm-185-frontier|Map barriers, subcases & attack frontier for Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]]
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_77150d8b83ad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]]
 
 <!-- agihome:end -->
 
