@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Polynomial Freiman-Ruzsa Co
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/polynomial-freiman-ruzsa-general-abelian-groups/#step-pm-185-frontier"
