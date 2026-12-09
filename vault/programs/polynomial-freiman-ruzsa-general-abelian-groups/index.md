@@ -28,6 +28,8 @@ Prove that there is an absolute constant C such that for every finite subset A o
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/pm-185-formalize|Formalize Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups in Lean 4]] `verified` · w20
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/pm-185-frontier|Map barriers, subcases & attack frontier for Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w30
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_77150d8b83ad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w60
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_75ecb1d61cad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w60
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/task_2d05e92713f15306|Sharpen lattice dilation bounds for nonproper convex coset progressions]] `verified` · w10
 
 <!-- agihome:end -->
 
