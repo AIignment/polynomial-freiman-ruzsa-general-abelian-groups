@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Polynomial Freiman-Ruzsa Co
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 3
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/polynomial-freiman-ruzsa-general-abelian-groups/#step-pm-185-frontier"
@@ -34,6 +34,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_77150d8b83ad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]]
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_75ecb1d61cad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]]
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_92dbd7155fdd|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]]
 
 <!-- agihome:end -->
 

@@ -30,6 +30,9 @@ Prove that there is an absolute constant C such that for every finite subset A o
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_77150d8b83ad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w60
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_75ecb1d61cad|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w60
 - [[programs/polynomial-freiman-ruzsa-general-abelian-groups/task_2d05e92713f15306|Sharpen lattice dilation bounds for nonproper convex coset progressions]] `verified` · w10
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/frt_92dbd7155fdd|Push the frontier: Polynomial Freiman-Ruzsa Conjecture for General Abelian Groups]] `verified` · w60
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/task_066703f3cbb3281e|Classify the three-coset threshold at doubling five thirds]] `verified` · w10
+- [[programs/polynomial-freiman-ruzsa-general-abelian-groups/task_ab699e8ad8e08391|Give small centered covers at the three-coset threshold]] `verified` · w10
 
 <!-- agihome:end -->
 
